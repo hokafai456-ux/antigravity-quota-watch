@@ -1,6 +1,6 @@
-"""Antigravity / Claude 額度公告監察程式。
+"""Antigravity / Claude / Codex 額度公告監察程式。
 
-定時讀取 Antigravity 同 Anthropic（Claude）官方公開頁面，
+定時讀取 Antigravity、Anthropic（Claude）同 OpenAI（Codex）官方公開頁面，
 找出「新出現」而且提到額度（quota / rate limit / usage limit 等）的句子，
 結果寫入 status.json 同 STATUS.md；疑似「派額度 / reset」的新公告另外寫入 alerts.json，
 由 GitHub Actions 開 Issue，GitHub 會自動 email 通知 repo 擁有人。
@@ -39,7 +39,14 @@ SOURCES = [
     {"id": "anthropic-news", "group": "Claude", "url": "https://www.anthropic.com/news", "type": "html"},
     {"id": "claude-blog", "group": "Claude", "url": "https://claude.com/blog", "type": "html"},
     {"id": "claude-code-changelog", "group": "Claude", "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md", "type": "markdown"},
+    # ---- Codex（OpenAI 官方）----
+    {"id": "codex-changelog", "group": "Codex", "url": "https://developers.openai.com/codex/changelog", "type": "html"},
+    {"id": "chatgpt-release-notes", "group": "Codex", "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes", "type": "html"},
+    {"id": "openai-community-announcements", "group": "Codex", "url": "https://community.openai.com/c/announcements/6.rss", "type": "rss"},
+    {"id": "openai-news-rss", "group": "Codex", "url": "https://openai.com/news/rss.xml", "type": "rss",
+     "must_contain": r"(?i)codex|rate limit|usage limit"},
 ]
+GROUPS = ("Antigravity", "Claude", "Codex")
 
 # 同額度有關的關鍵字（記錄用）
 KEYWORDS = re.compile(
@@ -54,14 +61,14 @@ RESET_LIKE = re.compile(rf"(?i)\b{_VERB}\b.{{0,60}}\b{_NOUN}\b|\b{_NOUN}\b.{{0,6
 # 修 bug 句子通常唔係派額度，避免誤報
 NOT_RESET = re.compile(
     r"(?i)^\s*[-*]?\s*(?:fixed|fix|fixes|resolved)\b|\berror\b|\bbug\b|\bdisplay(?:ed|s)?\b|"
-    r"`|\bpanel\b|\bbanner\b|\bshow(?:s|ing)?\b|\bplugins?\b|\bAPI keys?\b|\bSDK\b|\bscrollbars?\b|\btime zone\b|"
+    r"`|\bpanels?\b|\bbanners?\b|\bshow(?:s|ing)?\b|\bplugins?\b|\bAPI keys?\b|\bSDK\b|\bscrollbars?\b|\btime zone\b|"
     r"^\s*[-*]?\s*(?:\[[^\]]+\]\s*)?(?:added|adjusted|improved|updated)\b(?!.*\b(?:subscribers?|users|customers|plans?)\b)"
 )
 
 MONTHS = r"(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sep(?:t(?:ember)?)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)"
 DATE_RE = re.compile(rf"\b{MONTHS}\.? \d{{1,2}},? \d{{4}}\b|\b\d{{4}}-\d{{2}}-\d{{2}}\b|\b\d{{1,2}} {MONTHS} \d{{4}}\b")
 TIME_RE = re.compile(r"(?i)\b\d{1,2}(?::\d{2})?\s?(?:am|pm)\b(?:\s?(?:PT|PST|PDT|ET|EST|EDT|UTC|GMT))?|\b\d{1,2}:\d{2}\s?(?:UTC|GMT|PT|ET)\b"
-                     r"|\b(?:today|tomorrow|tonight|this week|next week|immediately|now)\b")
+                     r"|\b(?:today|tomorrow|tonight|this week|next week|immediately)\b")
 
 
 def fetch(url: str) -> str:
@@ -180,7 +187,7 @@ def main() -> int:
 
     hits = (new_hits + hits)[:MAX_HITS]
     latest = {g: next((h for h in hits if h["looks_like_reset"] and h["group"] == g), None)
-              for g in ("Antigravity", "Claude")}
+              for g in GROUPS}
     status = {
         "checked_at": now,
         "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
@@ -194,7 +201,7 @@ def main() -> int:
     STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=1), "utf-8")
     STATUS_FILE.write_text(json.dumps(status, ensure_ascii=False, indent=2), "utf-8")
 
-    md = ["# Antigravity / Claude 額度公告監察\n", f"最後檢查：{now}（香港時間）\n", "## 來源狀態\n"]
+    md = ["# Antigravity / Claude / Codex 額度公告監察\n", f"最後檢查：{now}（香港時間）\n", "## 來源狀態\n"]
     for s in source_report:
         md.append(f"- [{s['group']}] {s['id']}：{'正常' if s['ok'] else '失敗 ' + s.get('error', '')}")
     md.append("\n## 最新相關公告（新到舊）\n")
