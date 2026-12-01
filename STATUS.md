@@ -1,6 +1,6 @@
 # Antigravity / Claude 額度公告監察
 
-最後檢查：2026-12-02T00:53:58+08:00（香港時間）
+最後檢查：2026-12-02T00:54:38+08:00（香港時間）
 
 ## 來源狀態
 
@@ -10,7 +10,7 @@
 - [Claude] claude-app-release-notes：正常
 - [Claude] claude-platform-release-notes：正常
 - [Claude] anthropic-news：正常
-- [Claude] claude-blog：失敗 HTTP Error 404: Not Found
+- [Claude] claude-blog：正常
 - [Claude] claude-code-changelog：正常
 
 ## 最新相關公告（新到舊）
