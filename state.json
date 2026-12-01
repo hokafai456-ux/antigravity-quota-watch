@@ -186,6 +186,72 @@
    "fd4125fc78c73209",
    "fdc5d0f1d15204cb"
   ],
-  "claude-blog": []
+  "claude-blog": [],
+  "codex-changelog": [
+   "018cc53e95ada7cd",
+   "0d120b1378581d56",
+   "106fd2579ca226da",
+   "21489d7f0982bd17",
+   "22228a547ceedd2d",
+   "3d563ee732dca2c7",
+   "4201751bc9cde708",
+   "58711f882d3ac824",
+   "5d2b24430f65da61",
+   "5dae4c0eec7141a1",
+   "65010862d9bb6f35",
+   "71227270915a22f6",
+   "7becdfb0e14937a3",
+   "7c7cd7f94625e795",
+   "7f5dde851211acee",
+   "8890eb9c5e715ce6",
+   "96c4559842d210dd",
+   "9a32e22762313e1c",
+   "9d537dc99839e9bc",
+   "a44f68ebe8011ccb",
+   "b032a4c061d48922",
+   "b950deab89141768",
+   "d1b2618a3a58404d",
+   "d51bdd65b8185fd1",
+   "d5c65520c5831b5e",
+   "d7aed95a8cef08a8",
+   "ef0b50f996aa4872"
+  ],
+  "chatgpt-release-notes": [
+   "01e63d664320d5aa",
+   "0b61ff20c76d8b62",
+   "23bef0c48c8cbdfd",
+   "266092632b3a43ea",
+   "2af538a34c1dbc43",
+   "2d1df1da9f872798",
+   "330ade6380e18de9",
+   "432fad903c04c78a",
+   "5f4adc7d8d8d011b",
+   "80296d7217d95300",
+   "863eb692edfbbf39",
+   "8b75d9c75f5a57ff",
+   "8c1cf3b8b6d0e1de",
+   "9b397918cd3ec3cb",
+   "aad4429af6f21aa9",
+   "b1d261dfdf10f107",
+   "b7e92aa048335458",
+   "c676705a0306b66c",
+   "caae4d1fd56db1b7",
+   "cef3d9e3bbeb73d0",
+   "ebc726b1941a0b7b",
+   "f6518c465300ebc9",
+   "f99751a1d1e77509",
+   "f9cef437b978e5e3"
+  ],
+  "openai-community-announcements": [
+   "1445a6dd18700b99",
+   "93e6681bd6f18d3d",
+   "b139e07adfd7eec2",
+   "c63db196e6c1d106"
+  ],
+  "openai-news-rss": [
+   "5a7c158e53352e35",
+   "835ef94a8edf23fe",
+   "8c651a9c9113c67d"
+  ]
  }
 }

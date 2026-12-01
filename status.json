@@ -1,11 +1,12 @@
 {
-  "checked_at": "2026-12-02T00:54:38+08:00",
+  "checked_at": "2026-12-02T00:57:05+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
   "new_this_run": 0,
   "latest_hit_at": null,
   "latest_reset_like": {
     "Antigravity": null,
-    "Claude": null
+    "Claude": null,
+    "Codex": null
   },
   "sources": [
     {
@@ -55,7 +56,7 @@
       "group": "Claude",
       "ok": true,
       "matched": 0,
-      "baseline_created": true
+      "baseline_created": false
     },
     {
       "id": "claude-code-changelog",
@@ -63,6 +64,34 @@
       "ok": true,
       "matched": 86,
       "baseline_created": false
+    },
+    {
+      "id": "codex-changelog",
+      "group": "Codex",
+      "ok": true,
+      "matched": 27,
+      "baseline_created": true
+    },
+    {
+      "id": "chatgpt-release-notes",
+      "group": "Codex",
+      "ok": true,
+      "matched": 24,
+      "baseline_created": true
+    },
+    {
+      "id": "openai-community-announcements",
+      "group": "Codex",
+      "ok": true,
+      "matched": 4,
+      "baseline_created": true
+    },
+    {
+      "id": "openai-news-rss",
+      "group": "Codex",
+      "ok": true,
+      "matched": 3,
+      "baseline_created": true
     }
   ],
   "hits": [],
