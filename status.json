@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-12-02T00:48:17+08:00",
+  "new_this_run": 0,
+  "latest_hit_at": null,
+  "latest_reset_like": null,
+  "sources": [
+    {
+      "id": "changelog",
+      "ok": true,
+      "matched": 75,
+      "baseline_created": true
+    },
+    {
+      "id": "blog",
+      "ok": true,
+      "matched": 0,
+      "baseline_created": true
+    },
+    {
+      "id": "google-blog-rss",
+      "ok": true,
+      "matched": 0,
+      "baseline_created": true
+    }
+  ],
+  "hits": [],
+  "note": "只偵測官方公開公告；讀唔到個人帳戶的 reset 倒數。"
+}
