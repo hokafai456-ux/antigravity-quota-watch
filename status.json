@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T00:48:17+08:00",
+  "checked_at": "2026-12-02T00:49:14+08:00",
   "new_this_run": 0,
   "latest_hit_at": null,
   "latest_reset_like": null,
@@ -8,19 +8,19 @@
       "id": "changelog",
       "ok": true,
       "matched": 75,
-      "baseline_created": true
+      "baseline_created": false
     },
     {
       "id": "blog",
       "ok": true,
       "matched": 0,
-      "baseline_created": true
+      "baseline_created": false
     },
     {
       "id": "google-blog-rss",
       "ok": true,
       "matched": 0,
-      "baseline_created": true
+      "baseline_created": false
     }
   ],
   "hits": [],
