@@ -1,13 +1,19 @@
-# 每 3 小時檢查一次 Antigravity 官方額度公告
+# 每 15 分鐘檢查 Antigravity / Claude 官方額度公告；有疑似派額度就開 Issue（GitHub 會 email 通知）
 name: quota-watch
 
 on:
   schedule:
-    - cron: "17 */3 * * *"
+    - cron: "*/15 * * * *"
   workflow_dispatch:
+    inputs:
+      test_alert:
+        description: "發一封測試通知 email"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: quota-watch
@@ -24,6 +30,15 @@ jobs:
           python-version: "3.12"
       - name: 執行監察
         run: python watch.py
+      - name: 有疑似派額度就開 Issue（觸發 email）
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TEST_ALERT: ${{ inputs.test_alert }}
+        run: |
+          python make_issue.py
+          if [ -f issue_title.txt ]; then
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$(cat issue_title.txt)" --body-file issue_body.md
+          fi
       - name: 提交結果
         run: |
           git config user.name "github-actions[bot]"
