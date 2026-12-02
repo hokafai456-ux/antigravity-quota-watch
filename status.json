@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-02T00:57:05+08:00",
+  "checked_at": "2026-12-02T22:15:42+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
-  "new_this_run": 0,
-  "latest_hit_at": null,
+  "new_this_run": 2,
+  "latest_hit_at": "2026-12-02T22:15:42+08:00",
   "latest_reset_like": {
     "Antigravity": null,
     "Claude": null,
@@ -62,7 +62,7 @@
       "id": "claude-code-changelog",
       "group": "Claude",
       "ok": true,
-      "matched": 86,
+      "matched": 88,
       "baseline_created": false
     },
     {
@@ -70,30 +70,51 @@
       "group": "Codex",
       "ok": true,
       "matched": 27,
-      "baseline_created": true
+      "baseline_created": false
     },
     {
       "id": "chatgpt-release-notes",
       "group": "Codex",
       "ok": true,
       "matched": 24,
-      "baseline_created": true
+      "baseline_created": false
     },
     {
       "id": "openai-community-announcements",
       "group": "Codex",
       "ok": true,
       "matched": 4,
-      "baseline_created": true
+      "baseline_created": false
     },
     {
       "id": "openai-news-rss",
       "group": "Codex",
       "ok": true,
       "matched": 3,
-      "baseline_created": true
+      "baseline_created": false
     }
   ],
-  "hits": [],
+  "hits": [
+    {
+      "first_seen": "2026-12-02T22:15:42+08:00",
+      "group": "Claude",
+      "source": "claude-code-changelog",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "announced": "版本 2.1.334",
+      "mentioned_times": [],
+      "text": "- [VSCode] Fixed the limit-reached banner in the panel calling the weekly limit \"weekly Sonnet limit\" on Pro and Enterprise plans",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-02T22:15:42+08:00",
+      "group": "Claude",
+      "source": "claude-code-changelog",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "announced": "版本 2.1.334",
+      "mentioned_times": [],
+      "text": "- [VSCode] Fixed the usage limit banner in the new look still saying the limit was hit after it had reset, and added a note to its warning when usage credits are on",
+      "looks_like_reset": false
+    }
+  ],
   "note": "只偵測官方公開公告；讀唔到個人帳戶的 reset 倒數。announced=公告/版本日期，mentioned_times=內文提到的時間。"
 }

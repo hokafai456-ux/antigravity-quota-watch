@@ -1,6 +1,6 @@
 # Antigravity / Claude / Codex 額度公告監察
 
-最後檢查：2026-12-02T00:57:05+08:00（香港時間）
+最後檢查：2026-12-02T22:15:42+08:00（香港時間）
 
 ## 來源狀態
 
@@ -19,4 +19,5 @@
 
 ## 最新相關公告（新到舊）
 
-暫時未有新公告。
+- [Claude] 偵測於 2026-12-02T22:15:42+08:00（公告日期：版本 2.1.334；內文時間：冇寫）- [VSCode] Fixed the limit-reached banner in the panel calling the weekly limit "weekly Sonnet limit" on Pro and Enterprise plans
+- [Claude] 偵測於 2026-12-02T22:15:42+08:00（公告日期：版本 2.1.334；內文時間：冇寫）- [VSCode] Fixed the usage limit banner in the new look still saying the limit was hit after it had reset, and added a note to its warning when usage credits are on
