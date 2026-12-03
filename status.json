@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-02T22:15:42+08:00",
+  "checked_at": "2026-12-04T00:44:26+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
   "new_this_run": 2,
-  "latest_hit_at": "2026-12-02T22:15:42+08:00",
+  "latest_hit_at": "2026-12-04T00:44:26+08:00",
   "latest_reset_like": {
     "Antigravity": null,
     "Claude": null,
@@ -62,7 +62,7 @@
       "id": "claude-code-changelog",
       "group": "Claude",
       "ok": true,
-      "matched": 88,
+      "matched": 90,
       "baseline_created": false
     },
     {
@@ -95,6 +95,26 @@
     }
   ],
   "hits": [
+    {
+      "first_seen": "2026-12-04T00:44:26+08:00",
+      "group": "Claude",
+      "source": "claude-code-changelog",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "announced": "版本 2.1.335",
+      "mentioned_times": [],
+      "text": "- Updated the `/claude-api` skill with the SDKs' error codes and stream errors, simplified its retry guidance, and fixed its rate limit header names and C# exception classes",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-04T00:44:26+08:00",
+      "group": "Claude",
+      "source": "claude-code-changelog",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "announced": "版本 2.1.335",
+      "mentioned_times": [],
+      "text": "- [VSCode] Improved the new look: the sessions view puts sessions first with usage limits at the bottom, and the `/` menu, right-click menu, session history and Account and usage are easier to read",
+      "looks_like_reset": false
+    },
     {
       "first_seen": "2026-12-02T22:15:42+08:00",
       "group": "Claude",
