@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-04T00:44:26+08:00",
+  "checked_at": "2026-12-04T17:02:02+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
-  "new_this_run": 2,
-  "latest_hit_at": "2026-12-04T00:44:26+08:00",
+  "new_this_run": 10,
+  "latest_hit_at": "2026-12-04T17:02:02+08:00",
   "latest_reset_like": {
     "Antigravity": null,
     "Claude": null,
@@ -13,7 +13,7 @@
       "id": "antigravity-changelog",
       "group": "Antigravity",
       "ok": true,
-      "matched": 75,
+      "matched": 78,
       "baseline_created": false
     },
     {
@@ -34,7 +34,7 @@
       "id": "claude-app-release-notes",
       "group": "Claude",
       "ok": true,
-      "matched": 2,
+      "matched": 0,
       "baseline_created": false
     },
     {
@@ -62,14 +62,14 @@
       "id": "claude-code-changelog",
       "group": "Claude",
       "ok": true,
-      "matched": 90,
+      "matched": 93,
       "baseline_created": false
     },
     {
       "id": "codex-changelog",
       "group": "Codex",
       "ok": true,
-      "matched": 27,
+      "matched": 30,
       "baseline_created": false
     },
     {
@@ -95,6 +95,106 @@
     }
   ],
   "hits": [
+    {
+      "first_seen": "2026-12-04T17:02:02+08:00",
+      "group": "Antigravity",
+      "source": "antigravity-changelog",
+      "url": "https://antigravity.google/docs/changelog",
+      "announced": "December 3, 2026",
+      "mentioned_times": [],
+      "text": "Continuing automations, account privacy toggle, and context quota indicator.",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-04T17:02:02+08:00",
+      "group": "Antigravity",
+      "source": "antigravity-changelog",
+      "url": "https://antigravity.google/docs/changelog",
+      "announced": "December 3, 2026",
+      "mentioned_times": [],
+      "text": "This release lets scheduled automations continue in the same conversation, adds a Hide name and email toggle for screen-sharing, and enables the context and quota indicator setting on personal plans.",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-04T17:02:02+08:00",
+      "group": "Antigravity",
+      "source": "antigravity-changelog",
+      "url": "https://antigravity.google/docs/changelog",
+      "announced": "December 3, 2026",
+      "mentioned_times": [],
+      "text": "Added a toggle for the message box context and quota indicator in Settings under Appearance and Advanced Settings.",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-04T17:02:02+08:00",
+      "group": "Claude",
+      "source": "claude-code-changelog",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "announced": "版本 2.1.336",
+      "mentioned_times": [],
+      "text": "- Added `CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS` so unattended retry mode can end a subagent's wait at some usage limits instead of sleeping until they reset",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-04T17:02:02+08:00",
+      "group": "Claude",
+      "source": "claude-code-changelog",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "announced": "版本 2.1.336",
+      "mentioned_times": [],
+      "text": "- Fixed the usage limit message repeating each time a background agent or workflow finished while the session was at its limit",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-04T17:02:02+08:00",
+      "group": "Claude",
+      "source": "claude-code-changelog",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "announced": "版本 2.1.336",
+      "mentioned_times": [],
+      "text": "- [VSCode] Fixed a closed 5-hour or weekly limit warning coming back in every new session while usage credits are off",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-04T17:02:02+08:00",
+      "group": "Codex",
+      "source": "codex-changelog",
+      "url": "https://developers.openai.com/codex/changelog",
+      "announced": "2026-12-04",
+      "mentioned_times": [],
+      "text": "/status opens a tabbed report with live usage, rate limits, and the active chat’s confirmed permissions.",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-04T17:02:02+08:00",
+      "group": "Codex",
+      "source": "codex-changelog",
+      "url": "https://developers.openai.com/codex/changelog",
+      "announced": "2026-12-04",
+      "mentioned_times": [],
+      "text": "#63661 Remove no-op rate limit polling hooks from the TUI @jif-oai .",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-04T17:02:02+08:00",
+      "group": "Codex",
+      "source": "codex-changelog",
+      "url": "https://developers.openai.com/codex/changelog",
+      "announced": "2026-12-04",
+      "mentioned_times": [],
+      "text": "#63838 Scope TUI rate limits to the active thread's provider @etraut-openai .",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-04T17:02:02+08:00",
+      "group": "Codex",
+      "source": "codex-changelog",
+      "url": "https://developers.openai.com/codex/changelog",
+      "announced": "2026-12-04",
+      "mentioned_times": [],
+      "text": "#63877 Show the quota plan in /status @etraut-openai .",
+      "looks_like_reset": false
+    },
     {
       "first_seen": "2026-12-04T00:44:26+08:00",
       "group": "Claude",
