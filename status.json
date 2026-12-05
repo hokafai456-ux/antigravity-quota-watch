@@ -1,12 +1,21 @@
 {
-  "checked_at": "2026-12-05T08:23:28+08:00",
+  "checked_at": "2026-12-05T16:10:10+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
   "new_this_run": 1,
-  "latest_hit_at": "2026-12-05T08:23:28+08:00",
+  "latest_hit_at": "2026-12-05T16:10:10+08:00",
   "latest_reset_like": {
     "Antigravity": null,
     "Claude": null,
-    "Codex": null
+    "Codex": {
+      "first_seen": "2026-12-05T16:10:10+08:00",
+      "group": "Codex",
+      "source": "chatgpt-release-notes",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "announced": "December 4, 2026",
+      "mentioned_times": [],
+      "text": "Generating suggestions doesn’t cost extra, use credits, or count toward usage limits.",
+      "looks_like_reset": true
+    }
   },
   "sources": [
     {
@@ -76,7 +85,7 @@
       "id": "chatgpt-release-notes",
       "group": "Codex",
       "ok": true,
-      "matched": 24,
+      "matched": 25,
       "baseline_created": false
     },
     {
@@ -95,6 +104,16 @@
     }
   ],
   "hits": [
+    {
+      "first_seen": "2026-12-05T16:10:10+08:00",
+      "group": "Codex",
+      "source": "chatgpt-release-notes",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "announced": "December 4, 2026",
+      "mentioned_times": [],
+      "text": "Generating suggestions doesn’t cost extra, use credits, or count toward usage limits.",
+      "looks_like_reset": true
+    },
     {
       "first_seen": "2026-12-05T08:23:28+08:00",
       "group": "Claude",
