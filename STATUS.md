@@ -1,6 +1,6 @@
 # Antigravity / Claude / Codex 額度公告監察
 
-最後檢查：2026-12-05T01:54:37+08:00（香港時間）
+最後檢查：2026-12-05T08:23:28+08:00（香港時間）
 
 ## 來源狀態
 
@@ -19,6 +19,7 @@
 
 ## 最新相關公告（新到舊）
 
+- [Claude] 偵測於 2026-12-05T08:23:28+08:00（公告日期：版本 2.1.337；內文時間：冇寫）- Fixed cloud sessions at a usage limit sending a refused request for every new notification
 - [Antigravity] 偵測於 2026-12-04T17:02:02+08:00（公告日期：December 3, 2026；內文時間：冇寫）Continuing automations, account privacy toggle, and context quota indicator.
 - [Antigravity] 偵測於 2026-12-04T17:02:02+08:00（公告日期：December 3, 2026；內文時間：冇寫）This release lets scheduled automations continue in the same conversation, adds a Hide name and email toggle for screen-sharing, and enables the context and quota indicator setting on personal plans.
 - [Antigravity] 偵測於 2026-12-04T17:02:02+08:00（公告日期：December 3, 2026；內文時間：冇寫）Added a toggle for the message box context and quota indicator in Settings under Appearance and Advanced Settings.

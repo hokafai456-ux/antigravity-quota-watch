@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-05T01:54:37+08:00",
+  "checked_at": "2026-12-05T08:23:28+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
-  "new_this_run": 0,
-  "latest_hit_at": "2026-12-04T17:02:02+08:00",
+  "new_this_run": 1,
+  "latest_hit_at": "2026-12-05T08:23:28+08:00",
   "latest_reset_like": {
     "Antigravity": null,
     "Claude": null,
@@ -62,14 +62,14 @@
       "id": "claude-code-changelog",
       "group": "Claude",
       "ok": true,
-      "matched": 93,
+      "matched": 94,
       "baseline_created": false
     },
     {
       "id": "codex-changelog",
       "group": "Codex",
       "ok": true,
-      "matched": 30,
+      "matched": 28,
       "baseline_created": false
     },
     {
@@ -95,6 +95,16 @@
     }
   ],
   "hits": [
+    {
+      "first_seen": "2026-12-05T08:23:28+08:00",
+      "group": "Claude",
+      "source": "claude-code-changelog",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "announced": "版本 2.1.337",
+      "mentioned_times": [],
+      "text": "- Fixed cloud sessions at a usage limit sending a refused request for every new notification",
+      "looks_like_reset": false
+    },
     {
       "first_seen": "2026-12-04T17:02:02+08:00",
       "group": "Antigravity",
