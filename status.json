@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-07T05:00:27+08:00",
+  "checked_at": "2026-12-07T10:29:35+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
-  "new_this_run": 0,
-  "latest_hit_at": "2026-12-05T16:10:10+08:00",
+  "new_this_run": 2,
+  "latest_hit_at": "2026-12-07T10:29:35+08:00",
   "latest_reset_like": {
     "Antigravity": null,
     "Claude": null,
@@ -22,7 +22,7 @@
       "id": "antigravity-changelog",
       "group": "Antigravity",
       "ok": true,
-      "matched": 78,
+      "matched": 80,
       "baseline_created": false
     },
     {
@@ -78,7 +78,7 @@
       "id": "codex-changelog",
       "group": "Codex",
       "ok": true,
-      "matched": 30,
+      "matched": 26,
       "baseline_created": false
     },
     {
@@ -104,6 +104,26 @@
     }
   ],
   "hits": [
+    {
+      "first_seen": "2026-12-07T10:29:35+08:00",
+      "group": "Antigravity",
+      "source": "antigravity-changelog",
+      "url": "https://antigravity.google/docs/changelog",
+      "announced": null,
+      "mentioned_times": [],
+      "text": "Getting started Install and launch your first agent → Remote Control Drive desktop and CLI sessions from any browser → Plans and pricing Tiers, AI credit pools, and rate limits → Slash commands Built-in commands for App, CLI, and IDEs → .",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-07T10:29:35+08:00",
+      "group": "Antigravity",
+      "source": "antigravity-changelog",
+      "url": "https://antigravity.google/docs/changelog",
+      "announced": null,
+      "mentioned_times": [],
+      "text": "Try searching Choose a model Model quotas (/usage) Swarm (/swarm) MCP setup Google Workspace Agent skills .",
+      "looks_like_reset": false
+    },
     {
       "first_seen": "2026-12-05T16:10:10+08:00",
       "group": "Codex",

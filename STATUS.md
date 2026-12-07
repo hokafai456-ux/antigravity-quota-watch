@@ -1,6 +1,6 @@
 # Antigravity / Claude / Codex 額度公告監察
 
-最後檢查：2026-12-07T05:00:27+08:00（香港時間）
+最後檢查：2026-12-07T10:29:35+08:00（香港時間）
 
 ## 來源狀態
 
@@ -19,6 +19,8 @@
 
 ## 最新相關公告（新到舊）
 
+- [Antigravity] 偵測於 2026-12-07T10:29:35+08:00（公告日期：未知；內文時間：冇寫）Getting started Install and launch your first agent → Remote Control Drive desktop and CLI sessions from any browser → Plans and pricing Tiers, AI credit pools, and rate limits → Slash commands Built-in commands for App, CLI, and IDEs → .
+- [Antigravity] 偵測於 2026-12-07T10:29:35+08:00（公告日期：未知；內文時間：冇寫）Try searching Choose a model Model quotas (/usage) Swarm (/swarm) MCP setup Google Workspace Agent skills .
 - 🧧 疑似派額度 [Codex] 偵測於 2026-12-05T16:10:10+08:00（公告日期：December 4, 2026；內文時間：冇寫）Generating suggestions doesn’t cost extra, use credits, or count toward usage limits.
 - [Claude] 偵測於 2026-12-05T08:23:28+08:00（公告日期：版本 2.1.337；內文時間：冇寫）- Fixed cloud sessions at a usage limit sending a refused request for every new notification
 - [Antigravity] 偵測於 2026-12-04T17:02:02+08:00（公告日期：December 3, 2026；內文時間：冇寫）Continuing automations, account privacy toggle, and context quota indicator.
