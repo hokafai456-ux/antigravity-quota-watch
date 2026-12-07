@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-07T10:29:35+08:00",
+  "checked_at": "2026-12-07T19:56:47+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
-  "new_this_run": 2,
+  "new_this_run": 0,
   "latest_hit_at": "2026-12-07T10:29:35+08:00",
   "latest_reset_like": {
     "Antigravity": null,
@@ -78,7 +78,7 @@
       "id": "codex-changelog",
       "group": "Codex",
       "ok": true,
-      "matched": 26,
+      "matched": 30,
       "baseline_created": false
     },
     {
