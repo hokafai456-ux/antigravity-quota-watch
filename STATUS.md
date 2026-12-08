@@ -1,6 +1,6 @@
 # Antigravity / Claude / Codex 額度公告監察
 
-最後檢查：2026-12-07T19:56:47+08:00（香港時間）
+最後檢查：2026-12-08T09:09:00+08:00（香港時間）
 
 ## 來源狀態
 
@@ -19,6 +19,11 @@
 
 ## 最新相關公告（新到舊）
 
+- [Antigravity] 偵測於 2026-12-08T09:09:00+08:00（公告日期：未知；內文時間：冇寫）Getting started Install and launch your first agent → Remote Agents Try it Run cloud agent tasks from web, App, or CLI → Remote Control Drive desktop and CLI sessions from any browser → Plans and pricing Tiers, AI credit pools, and rate limits → .
+- [Antigravity] 偵測於 2026-12-08T09:09:00+08:00（公告日期：未知；內文時間：冇寫）Try searching Slash commands Choose a model Model quotas (/usage) Swarm (/swarm) MCP setup Agent skills .
+- [Claude] 偵測於 2026-12-08T09:09:00+08:00（公告日期：版本 2.1.339；內文時間：冇寫）- Fixed usage limit warnings that came too early on phones, and that never came in the terminal for Team and Enterprise members whose usage credits won't cover them
+- [Claude] 偵測於 2026-12-08T09:09:00+08:00（公告日期：版本 2.1.339；內文時間：冇寫）- Fixed the desktop app's automatic "continue" after a restart, sleep or a usage limit showing as your own message on phones and claude.ai with Remote Control on
+- [Claude] 偵測於 2026-12-08T09:09:00+08:00（公告日期：版本 2.1.339；內文時間：冇寫）- Reverted the 2.1.337 fix for repeated refused requests in cloud sessions at a usage limit, because it could make Claude start again after you pressed Stop
 - [Antigravity] 偵測於 2026-12-07T10:29:35+08:00（公告日期：未知；內文時間：冇寫）Getting started Install and launch your first agent → Remote Control Drive desktop and CLI sessions from any browser → Plans and pricing Tiers, AI credit pools, and rate limits → Slash commands Built-in commands for App, CLI, and IDEs → .
 - [Antigravity] 偵測於 2026-12-07T10:29:35+08:00（公告日期：未知；內文時間：冇寫）Try searching Choose a model Model quotas (/usage) Swarm (/swarm) MCP setup Google Workspace Agent skills .
 - 🧧 疑似派額度 [Codex] 偵測於 2026-12-05T16:10:10+08:00（公告日期：December 4, 2026；內文時間：冇寫）Generating suggestions doesn’t cost extra, use credits, or count toward usage limits.
