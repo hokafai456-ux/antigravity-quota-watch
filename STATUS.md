@@ -1,6 +1,6 @@
 # Antigravity / Claude / Codex 額度公告監察
 
-最後檢查：2026-12-08T09:09:00+08:00（香港時間）
+最後檢查：2026-12-08T19:51:07+08:00（香港時間）
 
 ## 來源狀態
 
@@ -19,6 +19,7 @@
 
 ## 最新相關公告（新到舊）
 
+- [Antigravity] 偵測於 2026-12-08T19:51:07+08:00（公告日期：December 8, 2026；內文時間：冇寫）Fixed an issue where hitting your rolling 5-hour usage limit displayed a subscription upgrade prompt instead of 5-hour limit reset messaging..
 - [Antigravity] 偵測於 2026-12-08T09:09:00+08:00（公告日期：未知；內文時間：冇寫）Getting started Install and launch your first agent → Remote Agents Try it Run cloud agent tasks from web, App, or CLI → Remote Control Drive desktop and CLI sessions from any browser → Plans and pricing Tiers, AI credit pools, and rate limits → .
 - [Antigravity] 偵測於 2026-12-08T09:09:00+08:00（公告日期：未知；內文時間：冇寫）Try searching Slash commands Choose a model Model quotas (/usage) Swarm (/swarm) MCP setup Agent skills .
 - [Claude] 偵測於 2026-12-08T09:09:00+08:00（公告日期：版本 2.1.339；內文時間：冇寫）- Fixed usage limit warnings that came too early on phones, and that never came in the terminal for Team and Enterprise members whose usage credits won't cover them
