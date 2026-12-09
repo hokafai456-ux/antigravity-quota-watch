@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-09T06:50:08+08:00",
+  "checked_at": "2026-12-09T15:22:12+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
-  "new_this_run": 0,
-  "latest_hit_at": "2026-12-08T19:51:07+08:00",
+  "new_this_run": 4,
+  "latest_hit_at": "2026-12-09T15:22:12+08:00",
   "latest_reset_like": {
     "Antigravity": null,
     "Claude": null,
@@ -78,7 +78,7 @@
       "id": "codex-changelog",
       "group": "Codex",
       "ok": true,
-      "matched": 26,
+      "matched": 28,
       "baseline_created": false
     },
     {
@@ -104,6 +104,46 @@
     }
   ],
   "hits": [
+    {
+      "first_seen": "2026-12-09T15:22:12+08:00",
+      "group": "Codex",
+      "source": "codex-changelog",
+      "url": "https://developers.openai.com/codex/changelog",
+      "announced": "2026-12-09",
+      "mentioned_times": [],
+      "text": "View rate limits reported by custom model providers in /status .",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-09T15:22:12+08:00",
+      "group": "Codex",
+      "source": "codex-changelog",
+      "url": "https://developers.openai.com/codex/changelog",
+      "announced": "2026-12-09",
+      "mentioned_times": [],
+      "text": "#65091 Show custom provider rate limits in /status @etraut-openai .",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-09T15:22:12+08:00",
+      "group": "Codex",
+      "source": "codex-changelog",
+      "url": "https://developers.openai.com/codex/changelog",
+      "announced": "2026-12-09",
+      "mentioned_times": [],
+      "text": "#65193 Expose gateway spend in app-server account rate limits @alexsong-oai .",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-09T15:22:12+08:00",
+      "group": "Codex",
+      "source": "codex-changelog",
+      "url": "https://developers.openai.com/codex/changelog",
+      "announced": "2026-12-09",
+      "mentioned_times": [],
+      "text": "#65374 Use x-request-id in the route rate limit test @felixxia-oai .",
+      "looks_like_reset": false
+    },
     {
       "first_seen": "2026-12-08T19:51:07+08:00",
       "group": "Antigravity",
