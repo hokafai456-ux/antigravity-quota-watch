@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T18:49:06+08:00",
+  "checked_at": "2026-12-11T11:59:55+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
   "new_this_run": 0,
   "latest_hit_at": "2026-12-09T15:22:12+08:00",
@@ -78,7 +78,7 @@
       "id": "codex-changelog",
       "group": "Codex",
       "ok": true,
-      "matched": 33,
+      "matched": 32,
       "baseline_created": false
     },
     {
