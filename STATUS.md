@@ -1,6 +1,6 @@
 # Antigravity / Claude / Codex 額度公告監察
 
-最後檢查：2026-12-12T04:36:16+08:00（香港時間）
+最後檢查：2026-12-12T18:44:15+08:00（香港時間）
 
 ## 來源狀態
 
@@ -19,6 +19,7 @@
 
 ## 最新相關公告（新到舊）
 
+- [Antigravity] 偵測於 2026-12-12T18:44:15+08:00（公告日期：December 11, 2026；內文時間：冇寫）Fixed an issue where transient network or rate-limit errors could trigger unnecessary MCP OAuth token refreshes and concurrent refreshes could invalidate each other's tokens..
 - [Codex] 偵測於 2026-12-09T15:22:12+08:00（公告日期：2026-12-09；內文時間：冇寫）View rate limits reported by custom model providers in /status .
 - [Codex] 偵測於 2026-12-09T15:22:12+08:00（公告日期：2026-12-09；內文時間：冇寫）#65091 Show custom provider rate limits in /status @etraut-openai .
 - [Codex] 偵測於 2026-12-09T15:22:12+08:00（公告日期：2026-12-09；內文時間：冇寫）#65193 Expose gateway spend in app-server account rate limits @alexsong-oai .

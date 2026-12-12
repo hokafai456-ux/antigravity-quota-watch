@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-12T04:36:16+08:00",
+  "checked_at": "2026-12-12T18:44:15+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
-  "new_this_run": 0,
-  "latest_hit_at": "2026-12-09T15:22:12+08:00",
+  "new_this_run": 1,
+  "latest_hit_at": "2026-12-12T18:44:15+08:00",
   "latest_reset_like": {
     "Antigravity": null,
     "Claude": null,
@@ -22,7 +22,7 @@
       "id": "antigravity-changelog",
       "group": "Antigravity",
       "ok": true,
-      "matched": 81,
+      "matched": 82,
       "baseline_created": false
     },
     {
@@ -78,7 +78,7 @@
       "id": "codex-changelog",
       "group": "Codex",
       "ok": true,
-      "matched": 32,
+      "matched": 28,
       "baseline_created": false
     },
     {
@@ -104,6 +104,16 @@
     }
   ],
   "hits": [
+    {
+      "first_seen": "2026-12-12T18:44:15+08:00",
+      "group": "Antigravity",
+      "source": "antigravity-changelog",
+      "url": "https://antigravity.google/docs/changelog",
+      "announced": "December 11, 2026",
+      "mentioned_times": [],
+      "text": "Fixed an issue where transient network or rate-limit errors could trigger unnecessary MCP OAuth token refreshes and concurrent refreshes could invalidate each other's tokens..",
+      "looks_like_reset": false
+    },
     {
       "first_seen": "2026-12-09T15:22:12+08:00",
       "group": "Codex",
