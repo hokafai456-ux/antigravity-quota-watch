@@ -1,6 +1,6 @@
 # Antigravity / Claude / Codex 額度公告監察
 
-最後檢查：2026-12-14T14:36:13+08:00（香港時間）
+最後檢查：2026-12-15T10:42:22+08:00（香港時間）
 
 ## 來源狀態
 
@@ -19,6 +19,9 @@
 
 ## 最新相關公告（新到舊）
 
+- [Antigravity] 偵測於 2026-12-15T10:42:22+08:00（公告日期：November 26, 2026；內文時間：冇寫）Antigravity CLI 1.5.18 fixes corrupt or truncated image attachments, Windows plugin loading across drives, file permission checks on file:/// URIs, and Remote Control browser view issues affecting code copying, LaTeX math rendering, shell variables, and model quota loading..
+- 🧧 疑似派額度 [Codex] 偵測於 2026-12-15T10:42:22+08:00（公告日期：December 14, 2026；內文時間：冇寫）Check your remaining allowance and reset times in Settings → Usage ..
+- [Codex] 偵測於 2026-12-15T10:42:22+08:00（公告日期：Mon, 14 Dec 2026 19:35:44 +0000；內文時間：冇寫）Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin
 - [Antigravity] 偵測於 2026-12-12T18:44:15+08:00（公告日期：December 11, 2026；內文時間：冇寫）Fixed an issue where transient network or rate-limit errors could trigger unnecessary MCP OAuth token refreshes and concurrent refreshes could invalidate each other's tokens..
 - [Codex] 偵測於 2026-12-09T15:22:12+08:00（公告日期：2026-12-09；內文時間：冇寫）View rate limits reported by custom model providers in /status .
 - [Codex] 偵測於 2026-12-09T15:22:12+08:00（公告日期：2026-12-09；內文時間：冇寫）#65091 Show custom provider rate limits in /status @etraut-openai .
