@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-15T10:42:22+08:00",
+  "checked_at": "2026-12-16T06:10:35+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
   "new_this_run": 3,
-  "latest_hit_at": "2026-12-15T10:42:22+08:00",
+  "latest_hit_at": "2026-12-16T06:10:35+08:00",
   "latest_reset_like": {
     "Antigravity": null,
     "Claude": null,
@@ -22,7 +22,7 @@
       "id": "antigravity-changelog",
       "group": "Antigravity",
       "ok": true,
-      "matched": 26,
+      "matched": 27,
       "baseline_created": false
     },
     {
@@ -71,14 +71,14 @@
       "id": "claude-code-changelog",
       "group": "Claude",
       "ok": true,
-      "matched": 97,
+      "matched": 98,
       "baseline_created": false
     },
     {
       "id": "codex-changelog",
       "group": "Codex",
       "ok": true,
-      "matched": 32,
+      "matched": 27,
       "baseline_created": false
     },
     {
@@ -104,6 +104,36 @@
     }
   ],
   "hits": [
+    {
+      "first_seen": "2026-12-16T06:10:35+08:00",
+      "group": "Antigravity",
+      "source": "antigravity-changelog",
+      "url": "https://antigravity.google/docs/changelog",
+      "announced": "December 15, 2026",
+      "mentioned_times": [],
+      "text": "This release adds manual plan and quota refresh across settings and menus, a built-in browser launcher in the Overview panel, and four new partner plugins in the Marketplace.",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-16T06:10:35+08:00",
+      "group": "Claude",
+      "source": "claude-code-changelog",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "announced": "版本 2.1.348",
+      "mentioned_times": [],
+      "text": "- Fixed the usage limit message repeating each time a background command, scheduled task, teammate or other notice woke Claude at the limit",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-16T06:10:35+08:00",
+      "group": "Codex",
+      "source": "openai-community-announcements",
+      "url": "https://community.openai.com/c/announcements/6.rss",
+      "announced": "Mon, 14 Dec 2026 19:35:44 +0000",
+      "mentioned_times": [],
+      "text": "Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin",
+      "looks_like_reset": false
+    },
     {
       "first_seen": "2026-12-15T10:42:22+08:00",
       "group": "Antigravity",
