@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-16T06:10:35+08:00",
+  "checked_at": "2026-12-16T17:49:40+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
-  "new_this_run": 3,
-  "latest_hit_at": "2026-12-16T06:10:35+08:00",
+  "new_this_run": 2,
+  "latest_hit_at": "2026-12-16T17:49:40+08:00",
   "latest_reset_like": {
     "Antigravity": null,
     "Claude": null,
@@ -78,7 +78,7 @@
       "id": "codex-changelog",
       "group": "Codex",
       "ok": true,
-      "matched": 27,
+      "matched": 33,
       "baseline_created": false
     },
     {
@@ -104,6 +104,26 @@
     }
   ],
   "hits": [
+    {
+      "first_seen": "2026-12-16T17:49:40+08:00",
+      "group": "Codex",
+      "source": "codex-changelog",
+      "url": "https://developers.openai.com/codex/changelog",
+      "announced": "2026-12-15",
+      "mentioned_times": [],
+      "text": "#66969 Show retry guidance for terminal rate-limit errors @etraut-openai .",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-16T17:49:40+08:00",
+      "group": "Codex",
+      "source": "openai-community-announcements",
+      "url": "https://community.openai.com/c/announcements/6.rss",
+      "announced": "Mon, 14 Dec 2026 19:35:44 +0000",
+      "mentioned_times": [],
+      "text": "Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin",
+      "looks_like_reset": false
+    },
     {
       "first_seen": "2026-12-16T06:10:35+08:00",
       "group": "Antigravity",
