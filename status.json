@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-18T03:10:58+08:00",
+  "checked_at": "2026-12-18T06:47:42+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
-  "new_this_run": 4,
-  "latest_hit_at": "2026-12-18T03:10:58+08:00",
+  "new_this_run": 1,
+  "latest_hit_at": "2026-12-18T06:47:42+08:00",
   "latest_reset_like": {
     "Antigravity": null,
     "Claude": null,
@@ -78,7 +78,7 @@
       "id": "codex-changelog",
       "group": "Codex",
       "ok": true,
-      "matched": 33,
+      "matched": 29,
       "baseline_created": false
     },
     {
@@ -104,6 +104,16 @@
     }
   ],
   "hits": [
+    {
+      "first_seen": "2026-12-18T06:47:42+08:00",
+      "group": "Codex",
+      "source": "openai-community-announcements",
+      "url": "https://community.openai.com/c/announcements/6.rss",
+      "announced": "Mon, 14 Dec 2026 19:35:44 +0000",
+      "mentioned_times": [],
+      "text": "Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin",
+      "looks_like_reset": false
+    },
     {
       "first_seen": "2026-12-18T03:10:58+08:00",
       "group": "Claude",
@@ -492,16 +502,6 @@
       "announced": "2026-12-04",
       "mentioned_times": [],
       "text": "#63877 Show the quota plan in /status @etraut-openai .",
-      "looks_like_reset": false
-    },
-    {
-      "first_seen": "2026-12-04T00:44:26+08:00",
-      "group": "Claude",
-      "source": "claude-code-changelog",
-      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
-      "announced": "版本 2.1.335",
-      "mentioned_times": [],
-      "text": "- Updated the `/claude-api` skill with the SDKs' error codes and stream errors, simplified its retry guidance, and fixed its rate limit header names and C# exception classes",
       "looks_like_reset": false
     }
   ],

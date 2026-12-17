@@ -1,6 +1,6 @@
 # Antigravity / Claude / Codex 額度公告監察
 
-最後檢查：2026-12-18T03:10:58+08:00（香港時間）
+最後檢查：2026-12-18T06:47:42+08:00（香港時間）
 
 ## 來源狀態
 
@@ -19,6 +19,7 @@
 
 ## 最新相關公告（新到舊）
 
+- [Codex] 偵測於 2026-12-18T06:47:42+08:00（公告日期：Mon, 14 Dec 2026 19:35:44 +0000；內文時間：冇寫）Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin
 - [Claude] 偵測於 2026-12-18T03:10:58+08:00（公告日期：未知；內文時間：冇寫）Usage and Cost Analytics API Rate Limits API Analytics APIs Spend Limits API Classify cost with project tags OpenTelemetry .
 - [Claude] 偵測於 2026-12-18T03:10:58+08:00（公告日期：版本 2.1.352；內文時間：冇寫）- Fixed workflow agents starting over from the beginning after a usage limit reset, or when you resumed the workflow; they can now continue from where they stopped
 - [Claude] 偵測於 2026-12-18T03:10:58+08:00（公告日期：版本 2.1.352；內文時間：冇寫）- [VSCode] Fixed a chat that stopped at the usage limit starting a turn by itself after the window reloaded
@@ -58,4 +59,3 @@
 - [Codex] 偵測於 2026-12-04T17:02:02+08:00（公告日期：2026-12-04；內文時間：冇寫）#63661 Remove no-op rate limit polling hooks from the TUI @jif-oai .
 - [Codex] 偵測於 2026-12-04T17:02:02+08:00（公告日期：2026-12-04；內文時間：冇寫）#63838 Scope TUI rate limits to the active thread's provider @etraut-openai .
 - [Codex] 偵測於 2026-12-04T17:02:02+08:00（公告日期：2026-12-04；內文時間：冇寫）#63877 Show the quota plan in /status @etraut-openai .
-- [Claude] 偵測於 2026-12-04T00:44:26+08:00（公告日期：版本 2.1.335；內文時間：冇寫）- Updated the `/claude-api` skill with the SDKs' error codes and stream errors, simplified its retry guidance, and fixed its rate limit header names and C# exception classes
