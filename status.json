@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-17T22:22:00+08:00",
+  "checked_at": "2026-12-18T03:10:58+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
-  "new_this_run": 0,
-  "latest_hit_at": "2026-12-17T09:06:02+08:00",
+  "new_this_run": 4,
+  "latest_hit_at": "2026-12-18T03:10:58+08:00",
   "latest_reset_like": {
     "Antigravity": null,
     "Claude": null,
@@ -50,7 +50,7 @@
       "id": "claude-platform-release-notes",
       "group": "Claude",
       "ok": true,
-      "matched": 19,
+      "matched": 20,
       "baseline_created": false
     },
     {
@@ -71,7 +71,7 @@
       "id": "claude-code-changelog",
       "group": "Claude",
       "ok": true,
-      "matched": 98,
+      "matched": 100,
       "baseline_created": false
     },
     {
@@ -104,6 +104,46 @@
     }
   ],
   "hits": [
+    {
+      "first_seen": "2026-12-18T03:10:58+08:00",
+      "group": "Claude",
+      "source": "claude-platform-release-notes",
+      "url": "https://docs.claude.com/en/release-notes/overview",
+      "announced": null,
+      "mentioned_times": [],
+      "text": "Usage and Cost Analytics API Rate Limits API Analytics APIs Spend Limits API Classify cost with project tags OpenTelemetry .",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-18T03:10:58+08:00",
+      "group": "Claude",
+      "source": "claude-code-changelog",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "announced": "版本 2.1.352",
+      "mentioned_times": [],
+      "text": "- Fixed workflow agents starting over from the beginning after a usage limit reset, or when you resumed the workflow; they can now continue from where they stopped",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-18T03:10:58+08:00",
+      "group": "Claude",
+      "source": "claude-code-changelog",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "announced": "版本 2.1.352",
+      "mentioned_times": [],
+      "text": "- [VSCode] Fixed a chat that stopped at the usage limit starting a turn by itself after the window reloaded",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-18T03:10:58+08:00",
+      "group": "Codex",
+      "source": "openai-community-announcements",
+      "url": "https://community.openai.com/c/announcements/6.rss",
+      "announced": "Mon, 14 Dec 2026 19:35:44 +0000",
+      "mentioned_times": [],
+      "text": "Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin",
+      "looks_like_reset": false
+    },
     {
       "first_seen": "2026-12-17T09:06:02+08:00",
       "group": "Codex",
@@ -462,36 +502,6 @@
       "announced": "版本 2.1.335",
       "mentioned_times": [],
       "text": "- Updated the `/claude-api` skill with the SDKs' error codes and stream errors, simplified its retry guidance, and fixed its rate limit header names and C# exception classes",
-      "looks_like_reset": false
-    },
-    {
-      "first_seen": "2026-12-04T00:44:26+08:00",
-      "group": "Claude",
-      "source": "claude-code-changelog",
-      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
-      "announced": "版本 2.1.335",
-      "mentioned_times": [],
-      "text": "- [VSCode] Improved the new look: the sessions view puts sessions first with usage limits at the bottom, and the `/` menu, right-click menu, session history and Account and usage are easier to read",
-      "looks_like_reset": false
-    },
-    {
-      "first_seen": "2026-12-02T22:15:42+08:00",
-      "group": "Claude",
-      "source": "claude-code-changelog",
-      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
-      "announced": "版本 2.1.334",
-      "mentioned_times": [],
-      "text": "- [VSCode] Fixed the limit-reached banner in the panel calling the weekly limit \"weekly Sonnet limit\" on Pro and Enterprise plans",
-      "looks_like_reset": false
-    },
-    {
-      "first_seen": "2026-12-02T22:15:42+08:00",
-      "group": "Claude",
-      "source": "claude-code-changelog",
-      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
-      "announced": "版本 2.1.334",
-      "mentioned_times": [],
-      "text": "- [VSCode] Fixed the usage limit banner in the new look still saying the limit was hit after it had reset, and added a note to its warning when usage credits are on",
       "looks_like_reset": false
     }
   ],
