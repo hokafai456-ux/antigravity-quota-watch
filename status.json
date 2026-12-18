@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-18T22:23:37+08:00",
+  "checked_at": "2026-12-19T03:07:24+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
   "new_this_run": 1,
-  "latest_hit_at": "2026-12-18T22:23:37+08:00",
+  "latest_hit_at": "2026-12-19T03:07:24+08:00",
   "latest_reset_like": {
     "Antigravity": null,
     "Claude": null,
@@ -78,7 +78,7 @@
       "id": "codex-changelog",
       "group": "Codex",
       "ok": true,
-      "matched": 33,
+      "matched": 28,
       "baseline_created": false
     },
     {
@@ -104,6 +104,16 @@
     }
   ],
   "hits": [
+    {
+      "first_seen": "2026-12-19T03:07:24+08:00",
+      "group": "Claude",
+      "source": "claude-platform-release-notes",
+      "url": "https://docs.claude.com/en/release-notes/overview",
+      "announced": "2026-02-01",
+      "mentioned_times": [],
+      "text": "Pricing, rate limits, and waitlist access are the same as for Claude Opus 4.6 fast mode..",
+      "looks_like_reset": false
+    },
     {
       "first_seen": "2026-12-18T22:23:37+08:00",
       "group": "Codex",
@@ -492,16 +502,6 @@
       "announced": "2026-12-04",
       "mentioned_times": [],
       "text": "/status opens a tabbed report with live usage, rate limits, and the active chat’s confirmed permissions.",
-      "looks_like_reset": false
-    },
-    {
-      "first_seen": "2026-12-04T17:02:02+08:00",
-      "group": "Codex",
-      "source": "codex-changelog",
-      "url": "https://developers.openai.com/codex/changelog",
-      "announced": "2026-12-04",
-      "mentioned_times": [],
-      "text": "#63661 Remove no-op rate limit polling hooks from the TUI @jif-oai .",
       "looks_like_reset": false
     }
   ],
