@@ -1,6 +1,6 @@
 # Antigravity / Claude / Codex 額度公告監察
 
-最後檢查：2026-12-19T03:07:24+08:00（香港時間）
+最後檢查：2026-12-19T06:44:07+08:00（香港時間）
 
 ## 來源狀態
 
@@ -19,6 +19,8 @@
 
 ## 最新相關公告（新到舊）
 
+- [Claude] 偵測於 2026-12-19T06:44:07+08:00（公告日期：版本 2.1.353；內文時間：冇寫）- [Claude Code on the web] Improved scheduled task notifications: you can now also be told when a run starts but then fails (usage limits aside), usually once until a run works again
+- [Codex] 偵測於 2026-12-19T06:44:07+08:00（公告日期：Mon, 14 Dec 2026 19:35:44 +0000；內文時間：冇寫）Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin
 - [Claude] 偵測於 2026-12-19T03:07:24+08:00（公告日期：2026-02-01；內文時間：冇寫）Pricing, rate limits, and waitlist access are the same as for Claude Opus 4.6 fast mode..
 - [Codex] 偵測於 2026-12-18T22:23:37+08:00（公告日期：Mon, 14 Dec 2026 19:35:44 +0000；內文時間：冇寫）Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin
 - [Codex] 偵測於 2026-12-18T09:52:14+08:00（公告日期：Mon, 14 Dec 2026 19:35:44 +0000；內文時間：冇寫）Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin
@@ -57,5 +59,3 @@
 - [Antigravity] 偵測於 2026-12-04T17:02:02+08:00（公告日期：December 3, 2026；內文時間：冇寫）Added a toggle for the message box context and quota indicator in Settings under Appearance and Advanced Settings.
 - [Claude] 偵測於 2026-12-04T17:02:02+08:00（公告日期：版本 2.1.336；內文時間：冇寫）- Added `CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS` so unattended retry mode can end a subagent's wait at some usage limits instead of sleeping until they reset
 - [Claude] 偵測於 2026-12-04T17:02:02+08:00（公告日期：版本 2.1.336；內文時間：冇寫）- Fixed the usage limit message repeating each time a background agent or workflow finished while the session was at its limit
-- [Claude] 偵測於 2026-12-04T17:02:02+08:00（公告日期：版本 2.1.336；內文時間：冇寫）- [VSCode] Fixed a closed 5-hour or weekly limit warning coming back in every new session while usage credits are off
-- [Codex] 偵測於 2026-12-04T17:02:02+08:00（公告日期：2026-12-04；內文時間：冇寫）/status opens a tabbed report with live usage, rate limits, and the active chat’s confirmed permissions.

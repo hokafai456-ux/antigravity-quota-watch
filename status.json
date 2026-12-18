@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-19T03:07:24+08:00",
+  "checked_at": "2026-12-19T06:44:07+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
-  "new_this_run": 1,
-  "latest_hit_at": "2026-12-19T03:07:24+08:00",
+  "new_this_run": 2,
+  "latest_hit_at": "2026-12-19T06:44:07+08:00",
   "latest_reset_like": {
     "Antigravity": null,
     "Claude": null,
@@ -71,14 +71,14 @@
       "id": "claude-code-changelog",
       "group": "Claude",
       "ok": true,
-      "matched": 100,
+      "matched": 101,
       "baseline_created": false
     },
     {
       "id": "codex-changelog",
       "group": "Codex",
       "ok": true,
-      "matched": 28,
+      "matched": 33,
       "baseline_created": false
     },
     {
@@ -104,6 +104,26 @@
     }
   ],
   "hits": [
+    {
+      "first_seen": "2026-12-19T06:44:07+08:00",
+      "group": "Claude",
+      "source": "claude-code-changelog",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
+      "announced": "版本 2.1.353",
+      "mentioned_times": [],
+      "text": "- [Claude Code on the web] Improved scheduled task notifications: you can now also be told when a run starts but then fails (usage limits aside), usually once until a run works again",
+      "looks_like_reset": false
+    },
+    {
+      "first_seen": "2026-12-19T06:44:07+08:00",
+      "group": "Codex",
+      "source": "openai-community-announcements",
+      "url": "https://community.openai.com/c/announcements/6.rss",
+      "announced": "Mon, 14 Dec 2026 19:35:44 +0000",
+      "mentioned_times": [],
+      "text": "Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin",
+      "looks_like_reset": false
+    },
     {
       "first_seen": "2026-12-19T03:07:24+08:00",
       "group": "Claude",
@@ -482,26 +502,6 @@
       "announced": "版本 2.1.336",
       "mentioned_times": [],
       "text": "- Fixed the usage limit message repeating each time a background agent or workflow finished while the session was at its limit",
-      "looks_like_reset": false
-    },
-    {
-      "first_seen": "2026-12-04T17:02:02+08:00",
-      "group": "Claude",
-      "source": "claude-code-changelog",
-      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
-      "announced": "版本 2.1.336",
-      "mentioned_times": [],
-      "text": "- [VSCode] Fixed a closed 5-hour or weekly limit warning coming back in every new session while usage credits are off",
-      "looks_like_reset": false
-    },
-    {
-      "first_seen": "2026-12-04T17:02:02+08:00",
-      "group": "Codex",
-      "source": "codex-changelog",
-      "url": "https://developers.openai.com/codex/changelog",
-      "announced": "2026-12-04",
-      "mentioned_times": [],
-      "text": "/status opens a tabbed report with live usage, rate limits, and the active chat’s confirmed permissions.",
       "looks_like_reset": false
     }
   ],
