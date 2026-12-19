@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-19T06:44:07+08:00",
+  "checked_at": "2026-12-19T09:42:36+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
-  "new_this_run": 2,
-  "latest_hit_at": "2026-12-19T06:44:07+08:00",
+  "new_this_run": 1,
+  "latest_hit_at": "2026-12-19T09:42:36+08:00",
   "latest_reset_like": {
     "Antigravity": null,
     "Claude": null,
@@ -78,7 +78,7 @@
       "id": "codex-changelog",
       "group": "Codex",
       "ok": true,
-      "matched": 33,
+      "matched": 31,
       "baseline_created": false
     },
     {
@@ -104,6 +104,16 @@
     }
   ],
   "hits": [
+    {
+      "first_seen": "2026-12-19T09:42:36+08:00",
+      "group": "Codex",
+      "source": "openai-community-announcements",
+      "url": "https://community.openai.com/c/announcements/6.rss",
+      "announced": "Mon, 14 Dec 2026 19:35:44 +0000",
+      "mentioned_times": [],
+      "text": "Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin",
+      "looks_like_reset": false
+    },
     {
       "first_seen": "2026-12-19T06:44:07+08:00",
       "group": "Claude",
@@ -492,16 +502,6 @@
       "announced": "版本 2.1.336",
       "mentioned_times": [],
       "text": "- Added `CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS` so unattended retry mode can end a subagent's wait at some usage limits instead of sleeping until they reset",
-      "looks_like_reset": false
-    },
-    {
-      "first_seen": "2026-12-04T17:02:02+08:00",
-      "group": "Claude",
-      "source": "claude-code-changelog",
-      "url": "https://raw.githubusercontent.com/anthropics/claude-code/main/CHANGELOG.md",
-      "announced": "版本 2.1.336",
-      "mentioned_times": [],
-      "text": "- Fixed the usage limit message repeating each time a background agent or workflow finished while the session was at its limit",
       "looks_like_reset": false
     }
   ],
