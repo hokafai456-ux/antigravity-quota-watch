@@ -1,6 +1,6 @@
 # Antigravity / Claude / Codex 額度公告監察
 
-最後檢查：2026-12-19T09:42:36+08:00（香港時間）
+最後檢查：2026-12-19T14:58:44+08:00（香港時間）
 
 ## 來源狀態
 
@@ -19,6 +19,7 @@
 
 ## 最新相關公告（新到舊）
 
+- [Codex] 偵測於 2026-12-19T14:58:44+08:00（公告日期：Mon, 14 Dec 2026 19:35:44 +0000；內文時間：冇寫）Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin
 - [Codex] 偵測於 2026-12-19T09:42:36+08:00（公告日期：Mon, 14 Dec 2026 19:35:44 +0000；內文時間：冇寫）Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin
 - [Claude] 偵測於 2026-12-19T06:44:07+08:00（公告日期：版本 2.1.353；內文時間：冇寫）- [Claude Code on the web] Improved scheduled task notifications: you can now also be told when a run starts but then fails (usage limits aside), usually once until a run works again
 - [Codex] 偵測於 2026-12-19T06:44:07+08:00（公告日期：Mon, 14 Dec 2026 19:35:44 +0000；內文時間：冇寫）Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin
@@ -58,4 +59,3 @@
 - [Antigravity] 偵測於 2026-12-04T17:02:02+08:00（公告日期：December 3, 2026；內文時間：冇寫）Continuing automations, account privacy toggle, and context quota indicator.
 - [Antigravity] 偵測於 2026-12-04T17:02:02+08:00（公告日期：December 3, 2026；內文時間：冇寫）This release lets scheduled automations continue in the same conversation, adds a Hide name and email toggle for screen-sharing, and enables the context and quota indicator setting on personal plans.
 - [Antigravity] 偵測於 2026-12-04T17:02:02+08:00（公告日期：December 3, 2026；內文時間：冇寫）Added a toggle for the message box context and quota indicator in Settings under Appearance and Advanced Settings.
-- [Claude] 偵測於 2026-12-04T17:02:02+08:00（公告日期：版本 2.1.336；內文時間：冇寫）- Added `CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS` so unattended retry mode can end a subagent's wait at some usage limits instead of sleeping until they reset
