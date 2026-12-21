@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-21T05:30:18+08:00",
+  "checked_at": "2026-12-21T08:37:46+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
-  "new_this_run": 0,
-  "latest_hit_at": "2026-12-21T02:04:34+08:00",
+  "new_this_run": 1,
+  "latest_hit_at": "2026-12-21T08:37:46+08:00",
   "latest_reset_like": {
     "Antigravity": null,
     "Claude": null,
@@ -78,7 +78,7 @@
       "id": "codex-changelog",
       "group": "Codex",
       "ok": true,
-      "matched": 28,
+      "matched": 33,
       "baseline_created": false
     },
     {
@@ -104,6 +104,16 @@
     }
   ],
   "hits": [
+    {
+      "first_seen": "2026-12-21T08:37:46+08:00",
+      "group": "Codex",
+      "source": "openai-community-announcements",
+      "url": "https://community.openai.com/c/announcements/6.rss",
+      "announced": "Mon, 14 Dec 2026 19:35:44 +0000",
+      "mentioned_times": [],
+      "text": "Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin",
+      "looks_like_reset": false
+    },
     {
       "first_seen": "2026-12-21T02:04:34+08:00",
       "group": "Codex",
@@ -492,16 +502,6 @@
       "announced": "版本 2.1.337",
       "mentioned_times": [],
       "text": "- Fixed cloud sessions at a usage limit sending a refused request for every new notification",
-      "looks_like_reset": false
-    },
-    {
-      "first_seen": "2026-12-04T17:02:02+08:00",
-      "group": "Antigravity",
-      "source": "antigravity-changelog",
-      "url": "https://antigravity.google/docs/changelog",
-      "announced": "December 3, 2026",
-      "mentioned_times": [],
-      "text": "Continuing automations, account privacy toggle, and context quota indicator.",
       "looks_like_reset": false
     }
   ],
