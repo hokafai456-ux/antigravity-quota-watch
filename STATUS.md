@@ -1,6 +1,6 @@
 # Antigravity / Claude / Codex 額度公告監察
 
-最後檢查：2026-12-21T23:54:20+08:00（香港時間）
+最後檢查：2026-12-22T06:48:11+08:00（香港時間）
 
 ## 來源狀態
 
@@ -19,6 +19,12 @@
 
 ## 最新相關公告（新到舊）
 
+- [Claude] 偵測於 2026-12-22T06:48:11+08:00（公告日期：版本 2.1.354；內文時間：冇寫）- Changed Opus and Sonnet to 5.6 on Google Cloud's Agent Platform and most Bedrock regions. With no quota, requests fail or hang: set `ANTHROPIC_DEFAULT_OPUS_MODEL` and `ANTHROPIC_DEFAULT_SONNET_MODEL`
+- [Claude] 偵測於 2026-12-22T06:48:11+08:00（公告日期：版本 2.1.354；內文時間：冇寫）- Fixed a background subagent with its own worktree editing your main checkout if it had changed nothing yet and was resumed after a usage limit or its turn limit
+- [Claude] 偵測於 2026-12-22T06:48:11+08:00（公告日期：版本 2.1.354；內文時間：冇寫）- Fixed Claude sometimes starting again by itself while a `/goal` is active: within a minute after you press Esc, or at a check-in after a usage limit resets when you've turned off auto-continue
+- [Claude] 偵測於 2026-12-22T06:48:11+08:00（公告日期：版本 2.1.354；內文時間：冇寫）- Remote Control: Fixed sessions looking idle in the Claude apps after an API error or usage limit, or appearing to keep working after Claude Code couldn't load your organization's required settings
+- [Claude] 偵測於 2026-12-22T06:48:11+08:00（公告日期：版本 2.1.354；內文時間：冇寫）- Improved subagents resumed after your plan's usage limit: they're now told that files may have changed, so they're less likely to overwrite edits you made during the wait
+- [Claude] 偵測於 2026-12-22T06:48:11+08:00（公告日期：版本 2.1.354；內文時間：冇寫）- Self-hosted runner: Changed the default Opus and Sonnet; without access or quota, sessions can fail, hang or switch model. Set both `ANTHROPIC_DEFAULT_OPUS_MODEL` and `ANTHROPIC_DEFAULT_SONNET_MODEL`
 - [Codex] 偵測於 2026-12-21T08:37:46+08:00（公告日期：Mon, 14 Dec 2026 19:35:44 +0000；內文時間：冇寫）Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin
 - [Codex] 偵測於 2026-12-21T02:04:34+08:00（公告日期：Mon, 14 Dec 2026 19:35:44 +0000；內文時間：冇寫）Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin
 - [Codex] 偵測於 2026-12-20T21:46:14+08:00（公告日期：Mon, 14 Dec 2026 19:35:44 +0000；內文時間：冇寫）Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin
@@ -53,9 +59,3 @@
 - [Antigravity] 偵測於 2026-12-08T09:09:00+08:00（公告日期：未知；內文時間：冇寫）Getting started Install and launch your first agent → Remote Agents Try it Run cloud agent tasks from web, App, or CLI → Remote Control Drive desktop and CLI sessions from any browser → Plans and pricing Tiers, AI credit pools, and rate limits → .
 - [Antigravity] 偵測於 2026-12-08T09:09:00+08:00（公告日期：未知；內文時間：冇寫）Try searching Slash commands Choose a model Model quotas (/usage) Swarm (/swarm) MCP setup Agent skills .
 - [Claude] 偵測於 2026-12-08T09:09:00+08:00（公告日期：版本 2.1.339；內文時間：冇寫）- Fixed usage limit warnings that came too early on phones, and that never came in the terminal for Team and Enterprise members whose usage credits won't cover them
-- [Claude] 偵測於 2026-12-08T09:09:00+08:00（公告日期：版本 2.1.339；內文時間：冇寫）- Fixed the desktop app's automatic "continue" after a restart, sleep or a usage limit showing as your own message on phones and claude.ai with Remote Control on
-- [Claude] 偵測於 2026-12-08T09:09:00+08:00（公告日期：版本 2.1.339；內文時間：冇寫）- Reverted the 2.1.337 fix for repeated refused requests in cloud sessions at a usage limit, because it could make Claude start again after you pressed Stop
-- [Antigravity] 偵測於 2026-12-07T10:29:35+08:00（公告日期：未知；內文時間：冇寫）Getting started Install and launch your first agent → Remote Control Drive desktop and CLI sessions from any browser → Plans and pricing Tiers, AI credit pools, and rate limits → Slash commands Built-in commands for App, CLI, and IDEs → .
-- [Antigravity] 偵測於 2026-12-07T10:29:35+08:00（公告日期：未知；內文時間：冇寫）Try searching Choose a model Model quotas (/usage) Swarm (/swarm) MCP setup Google Workspace Agent skills .
-- 🧧 疑似派額度 [Codex] 偵測於 2026-12-05T16:10:10+08:00（公告日期：December 4, 2026；內文時間：冇寫）Generating suggestions doesn’t cost extra, use credits, or count toward usage limits.
-- [Claude] 偵測於 2026-12-05T08:23:28+08:00（公告日期：版本 2.1.337；內文時間：冇寫）- Fixed cloud sessions at a usage limit sending a refused request for every new notification
