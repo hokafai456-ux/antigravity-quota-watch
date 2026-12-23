@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T06:38:27+08:00",
+  "checked_at": "2026-12-23T10:55:12+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
   "new_this_run": 0,
   "latest_hit_at": "2026-12-22T11:37:50+08:00",
@@ -78,7 +78,7 @@
       "id": "codex-changelog",
       "group": "Codex",
       "ok": true,
-      "matched": 31,
+      "matched": 28,
       "baseline_created": false
     },
     {
@@ -91,9 +91,8 @@
     {
       "id": "openai-community-announcements",
       "group": "Codex",
-      "ok": true,
-      "matched": 5,
-      "baseline_created": false
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "id": "openai-news-rss",
