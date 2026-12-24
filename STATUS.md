@@ -1,6 +1,6 @@
 # Antigravity / Claude / Codex 額度公告監察
 
-最後檢查：2026-12-24T23:39:58+08:00（香港時間）
+最後檢查：2026-12-25T04:51:23+08:00（香港時間）
 
 ## 來源狀態
 
@@ -14,11 +14,12 @@
 - [Claude] claude-code-changelog：正常
 - [Codex] codex-changelog：正常
 - [Codex] chatgpt-release-notes：正常
-- [Codex] openai-community-announcements：失敗 HTTP Error 429: Too Many Requests
+- [Codex] openai-community-announcements：正常
 - [Codex] openai-news-rss：正常
 
 ## 最新相關公告（新到舊）
 
+- [Codex] 偵測於 2026-12-25T04:51:23+08:00（公告日期：Mon, 14 Dec 2026 19:35:44 +0000；內文時間：冇寫）Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin
 - [Codex] 偵測於 2026-12-22T11:37:50+08:00（公告日期：Mon, 14 Dec 2026 19:35:44 +0000；內文時間：冇寫）Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin
 - [Claude] 偵測於 2026-12-22T06:48:11+08:00（公告日期：版本 2.1.354；內文時間：冇寫）- Changed Opus and Sonnet to 5.6 on Google Cloud's Agent Platform and most Bedrock regions. With no quota, requests fail or hang: set `ANTHROPIC_DEFAULT_OPUS_MODEL` and `ANTHROPIC_DEFAULT_SONNET_MODEL`
 - [Claude] 偵測於 2026-12-22T06:48:11+08:00（公告日期：版本 2.1.354；內文時間：冇寫）- Fixed a background subagent with its own worktree editing your main checkout if it had changed nothing yet and was resumed after a usage limit or its turn limit
@@ -58,4 +59,3 @@
 - [Codex] 偵測於 2026-12-09T15:22:12+08:00（公告日期：2026-12-09；內文時間：冇寫）#65374 Use x-request-id in the route rate limit test @felixxia-oai .
 - [Antigravity] 偵測於 2026-12-08T19:51:07+08:00（公告日期：December 8, 2026；內文時間：冇寫）Fixed an issue where hitting your rolling 5-hour usage limit displayed a subscription upgrade prompt instead of 5-hour limit reset messaging..
 - [Antigravity] 偵測於 2026-12-08T09:09:00+08:00（公告日期：未知；內文時間：冇寫）Getting started Install and launch your first agent → Remote Agents Try it Run cloud agent tasks from web, App, or CLI → Remote Control Drive desktop and CLI sessions from any browser → Plans and pricing Tiers, AI credit pools, and rate limits → .
-- [Antigravity] 偵測於 2026-12-08T09:09:00+08:00（公告日期：未知；內文時間：冇寫）Try searching Slash commands Choose a model Model quotas (/usage) Swarm (/swarm) MCP setup Agent skills .

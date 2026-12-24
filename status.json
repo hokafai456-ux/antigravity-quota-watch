@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-24T23:39:58+08:00",
+  "checked_at": "2026-12-25T04:51:23+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
-  "new_this_run": 0,
-  "latest_hit_at": "2026-12-22T11:37:50+08:00",
+  "new_this_run": 1,
+  "latest_hit_at": "2026-12-25T04:51:23+08:00",
   "latest_reset_like": {
     "Antigravity": null,
     "Claude": null,
@@ -78,7 +78,7 @@
       "id": "codex-changelog",
       "group": "Codex",
       "ok": true,
-      "matched": 30,
+      "matched": 28,
       "baseline_created": false
     },
     {
@@ -91,8 +91,9 @@
     {
       "id": "openai-community-announcements",
       "group": "Codex",
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "matched": 4,
+      "baseline_created": false
     },
     {
       "id": "openai-news-rss",
@@ -103,6 +104,16 @@
     }
   ],
   "hits": [
+    {
+      "first_seen": "2026-12-25T04:51:23+08:00",
+      "group": "Codex",
+      "source": "openai-community-announcements",
+      "url": "https://community.openai.com/c/announcements/6.rss",
+      "announced": "Mon, 14 Dec 2026 19:35:44 +0000",
+      "mentioned_times": [],
+      "text": "Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin",
+      "looks_like_reset": false
+    },
     {
       "first_seen": "2026-12-22T11:37:50+08:00",
       "group": "Codex",
@@ -491,16 +502,6 @@
       "announced": null,
       "mentioned_times": [],
       "text": "Getting started Install and launch your first agent → Remote Agents Try it Run cloud agent tasks from web, App, or CLI → Remote Control Drive desktop and CLI sessions from any browser → Plans and pricing Tiers, AI credit pools, and rate limits → .",
-      "looks_like_reset": false
-    },
-    {
-      "first_seen": "2026-12-08T09:09:00+08:00",
-      "group": "Antigravity",
-      "source": "antigravity-changelog",
-      "url": "https://antigravity.google/docs/changelog",
-      "announced": null,
-      "mentioned_times": [],
-      "text": "Try searching Slash commands Choose a model Model quotas (/usage) Swarm (/swarm) MCP setup Agent skills .",
       "looks_like_reset": false
     }
   ],
