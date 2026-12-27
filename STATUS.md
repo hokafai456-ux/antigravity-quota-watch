@@ -1,6 +1,6 @@
 # Antigravity / Claude / Codex 額度公告監察
 
-最後檢查：2026-12-27T09:29:44+08:00（香港時間）
+最後檢查：2026-12-27T15:38:44+08:00（香港時間）
 
 ## 來源狀態
 
@@ -14,7 +14,7 @@
 - [Claude] claude-code-changelog：正常
 - [Codex] codex-changelog：正常
 - [Codex] chatgpt-release-notes：正常
-- [Codex] openai-community-announcements：失敗 HTTP Error 429: Too Many Requests
+- [Codex] openai-community-announcements：正常
 - [Codex] openai-news-rss：正常
 
 ## 最新相關公告（新到舊）
