@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-31T09:55:46+08:00",
+  "checked_at": "2026-12-31T16:51:24+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
-  "new_this_run": 0,
-  "latest_hit_at": "2026-12-31T05:31:20+08:00",
+  "new_this_run": 1,
+  "latest_hit_at": "2026-12-31T16:51:24+08:00",
   "latest_reset_like": {
     "Antigravity": null,
     "Claude": null,
@@ -22,7 +22,7 @@
       "id": "antigravity-changelog",
       "group": "Antigravity",
       "ok": true,
-      "matched": 30,
+      "matched": 31,
       "baseline_created": false
     },
     {
@@ -104,6 +104,16 @@
     }
   ],
   "hits": [
+    {
+      "first_seen": "2026-12-31T16:51:24+08:00",
+      "group": "Antigravity",
+      "source": "antigravity-changelog",
+      "url": "https://antigravity.google/docs/changelog",
+      "announced": "December 31, 2026",
+      "mentioned_times": [],
+      "text": "Antigravity CLI 1.6.7 adds new filtering and safety defaults for conversation cleanup, refines swarm quota handling and model ordering, introduces escaped control-character rendering in tool approvals alongside standardized lowercase shortcut hints, improves content safety error messages and deletion performance, and delivers extensive fixes across Vim mode, Agent View, worktree cleanup, Auto mode permissions, Windows input handling, and remote sessions..",
+      "looks_like_reset": false
+    },
     {
       "first_seen": "2026-12-31T05:31:20+08:00",
       "group": "Antigravity",
@@ -492,16 +502,6 @@
       "announced": "Mon, 14 Dec 2026 19:35:44 +0000",
       "mentioned_times": [],
       "text": "Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin",
-      "looks_like_reset": false
-    },
-    {
-      "first_seen": "2026-12-12T18:44:15+08:00",
-      "group": "Antigravity",
-      "source": "antigravity-changelog",
-      "url": "https://antigravity.google/docs/changelog",
-      "announced": "December 11, 2026",
-      "mentioned_times": [],
-      "text": "Fixed an issue where transient network or rate-limit errors could trigger unnecessary MCP OAuth token refreshes and concurrent refreshes could invalidate each other's tokens..",
       "looks_like_reset": false
     }
   ],

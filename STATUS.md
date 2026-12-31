@@ -1,6 +1,6 @@
 # Antigravity / Claude / Codex 額度公告監察
 
-最後檢查：2026-12-31T09:55:46+08:00（香港時間）
+最後檢查：2026-12-31T16:51:24+08:00（香港時間）
 
 ## 來源狀態
 
@@ -19,6 +19,7 @@
 
 ## 最新相關公告（新到舊）
 
+- [Antigravity] 偵測於 2026-12-31T16:51:24+08:00（公告日期：December 31, 2026；內文時間：冇寫）Antigravity CLI 1.6.7 adds new filtering and safety defaults for conversation cleanup, refines swarm quota handling and model ordering, introduces escaped control-character rendering in tool approvals alongside standardized lowercase shortcut hints, improves content safety error messages and deletion performance, and delivers extensive fixes across Vim mode, Agent View, worktree cleanup, Auto mode permissions, Windows input handling, and remote sessions..
 - [Antigravity] 偵測於 2026-12-31T05:31:20+08:00（公告日期：December 29, 2026；內文時間：冇寫）Faster streaming and /resume, model quota bucket metadata, and broad auth and remote fixes.
 - [Antigravity] 偵測於 2026-12-31T05:31:20+08:00（公告日期：December 29, 2026；內文時間：冇寫）Antigravity CLI 1.6.5 adds model quota bucket metadata for custom status lines, improves headless streaming and /resume performance for large histories, relaxes /swarm placeholder mentions, and resolves a wide range of issues across Gemini API sessions, MCP servers, authentication, terminal input, headless commands, and remote agent and Remote Control reliability..
 - [Codex] 偵測於 2026-12-31T05:31:20+08:00（公告日期：Mon, 14 Dec 2026 19:35:44 +0000；內文時間：冇寫）Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin
@@ -58,4 +59,3 @@
 - [Antigravity] 偵測於 2026-12-15T10:42:22+08:00（公告日期：November 26, 2026；內文時間：冇寫）Antigravity CLI 1.5.18 fixes corrupt or truncated image attachments, Windows plugin loading across drives, file permission checks on file:/// URIs, and Remote Control browser view issues affecting code copying, LaTeX math rendering, shell variables, and model quota loading..
 - 🧧 疑似派額度 [Codex] 偵測於 2026-12-15T10:42:22+08:00（公告日期：December 14, 2026；內文時間：冇寫）Check your remaining allowance and reset times in Settings → Usage ..
 - [Codex] 偵測於 2026-12-15T10:42:22+08:00（公告日期：Mon, 14 Dec 2026 19:35:44 +0000；內文時間：冇寫）Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin
-- [Antigravity] 偵測於 2026-12-12T18:44:15+08:00（公告日期：December 11, 2026；內文時間：冇寫）Fixed an issue where transient network or rate-limit errors could trigger unnecessary MCP OAuth token refreshes and concurrent refreshes could invalidate each other's tokens..
