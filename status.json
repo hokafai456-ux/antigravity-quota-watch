@@ -1,21 +1,12 @@
 {
-  "checked_at": "2027-01-02T02:39:49+08:00",
+  "checked_at": "2027-01-02T08:10:17+08:00",
   "check_interval": "每 15 分鐘檢查；冇新嘢時 checked_at 最多每 3 小時更新一次",
-  "new_this_run": 0,
-  "latest_hit_at": "2027-01-01T06:26:10+08:00",
+  "new_this_run": 1,
+  "latest_hit_at": "2027-01-02T08:10:17+08:00",
   "latest_reset_like": {
     "Antigravity": null,
     "Claude": null,
-    "Codex": {
-      "first_seen": "2026-12-15T10:42:22+08:00",
-      "group": "Codex",
-      "source": "chatgpt-release-notes",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "announced": "December 14, 2026",
-      "mentioned_times": [],
-      "text": "Check your remaining allowance and reset times in Settings → Usage ..",
-      "looks_like_reset": true
-    }
+    "Codex": null
   },
   "sources": [
     {
@@ -104,6 +95,16 @@
     }
   ],
   "hits": [
+    {
+      "first_seen": "2027-01-02T08:10:17+08:00",
+      "group": "Codex",
+      "source": "openai-community-announcements",
+      "url": "https://community.openai.com/c/announcements/6.rss",
+      "announced": "Mon, 14 Dec 2026 19:35:44 +0000",
+      "mentioned_times": [],
+      "text": "Meet Skydive: Use your computer at the speed of thought — We’re introducing Skydive, a new way to control your computer by speaking or typing, right from the ChatGPT desktop app for macOS.. . . . Skydive can see what’s on your screen, click, type, and navigate across your apps in real time, operating over 10× faster than ChatGPT’s existing computer use capabilities.. You can interrupt it, give feedback, and change direction as you go.. What can you do with Skydive?. Work across apps by describin",
+      "looks_like_reset": false
+    },
     {
       "first_seen": "2027-01-01T06:26:10+08:00",
       "group": "Codex",
@@ -493,16 +494,6 @@
       "mentioned_times": [],
       "text": "Antigravity CLI 1.5.18 fixes corrupt or truncated image attachments, Windows plugin loading across drives, file permission checks on file:/// URIs, and Remote Control browser view issues affecting code copying, LaTeX math rendering, shell variables, and model quota loading..",
       "looks_like_reset": false
-    },
-    {
-      "first_seen": "2026-12-15T10:42:22+08:00",
-      "group": "Codex",
-      "source": "chatgpt-release-notes",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "announced": "December 14, 2026",
-      "mentioned_times": [],
-      "text": "Check your remaining allowance and reset times in Settings → Usage ..",
-      "looks_like_reset": true
     }
   ],
   "note": "只偵測官方公開公告；讀唔到個人帳戶的 reset 倒數。announced=公告/版本日期，mentioned_times=內文提到的時間。"
